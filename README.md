@@ -1,8 +1,8 @@
-# マストドン カスタム絵文字でお絵かきツール
+# Updater
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
-https://mamemomonga.github.io/mastodon-custom-emoji-oekaki/
+https://mamemomonga.github.io/Updater/
 
 # ツールの使い方
 
