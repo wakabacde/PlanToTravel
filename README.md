@@ -1,4 +1,4 @@
-# Updater
+# SimpleMusicBot
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
