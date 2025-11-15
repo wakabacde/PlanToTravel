@@ -1,4 +1,4 @@
-# SimpleMusicBot
+# PlanToTravel
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
